@@ -1,0 +1,9 @@
+name: advocate-education
+type: advocate
+layer: L1
+prompt_path: agents/advocate-education.prompt.md
+scoring:
+  dimensions:
+  - name: learning
+    weight: 1
+    description: Consider practical learning and coursework equally.

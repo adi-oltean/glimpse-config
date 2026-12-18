@@ -1,0 +1,9 @@
+name: screener-fit
+type: adversarial
+layer: L1
+prompt_path: agents/screener-fit.prompt.md
+scoring:
+  dimensions:
+  - name: role_fit
+    weight: 1
+    description: Match the stated skills to the job requirements.

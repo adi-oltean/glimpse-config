@@ -1,0 +1,9 @@
+name: advocate-projects
+type: advocate
+layer: L1
+prompt_path: agents/advocate-projects.prompt.md
+scoring:
+  dimensions:
+  - name: ownership
+    weight: 1
+    description: Identify the contribution made to the project.

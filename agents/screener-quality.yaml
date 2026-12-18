@@ -1,0 +1,9 @@
+name: screener-quality
+type: adversarial
+layer: L1
+prompt_path: agents/screener-quality.prompt.md
+scoring:
+  dimensions:
+  - name: specificity
+    weight: 1
+    description: Check for concrete outcomes and supporting evidence.

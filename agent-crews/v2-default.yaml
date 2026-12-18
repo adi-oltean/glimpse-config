@@ -1,0 +1,25 @@
+name: v2-default
+description: Generated exercise with simulated scores
+model: demo-sonnet
+agent_models:
+  advocate-work-history: demo-opus
+agents:
+- screener-fit
+- screener-quality
+- advocate-work-history
+- advocate-education
+- advocate-projects
+- composite-weighted-mean
+- composite-llm-judge
+primary_aggregator: composite-llm-judge
+screening:
+  agents:
+  - screener-fit
+  reject_below: 5.0
+ranking:
+  agent_weights:
+    screener-fit: 1
+    screener-quality: 1
+    advocate-work-history: 1
+    advocate-education: 1
+    advocate-projects: 1

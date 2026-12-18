@@ -1,0 +1,10 @@
+name: composite-llm-judge
+type: aggregator
+deps:
+- screener-fit
+- screener-quality
+- advocate-work-history
+- advocate-education
+- advocate-projects
+aggregation: llm_judge
+prompt_path: agents/composite-llm-judge.prompt.md

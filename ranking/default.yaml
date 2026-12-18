@@ -1,0 +1,6 @@
+agent_weights:
+  screener-fit: 1
+  screener-quality: 1
+  advocate-work-history: 1
+  advocate-education: 1
+  advocate-projects: 1

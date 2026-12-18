@@ -1,0 +1,10 @@
+name: software-engineer
+category: software
+greenhouse_job_ids:
+- 101
+description: Software Engineer. Reduce duplicate work in a batch scheduler and test
+  retries.
+requirements:
+- Python
+- SQL
+- Redis

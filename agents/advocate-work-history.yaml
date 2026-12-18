@@ -1,0 +1,9 @@
+name: advocate-work-history
+type: advocate
+layer: L1
+prompt_path: agents/advocate-work-history.prompt.md
+scoring:
+  dimensions:
+  - name: delivery
+    weight: 1
+    description: Identify evidence of delivering working systems.

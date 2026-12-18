@@ -1,0 +1,10 @@
+name: power-electrical-engineer
+category: power
+greenhouse_job_ids:
+- 103
+description: Power Electronics Engineer. Design and validate efficient power converters
+  for field instruments.
+requirements:
+- SPICE
+- PCB
+- DC-DC

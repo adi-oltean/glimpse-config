@@ -1,0 +1,10 @@
+name: electrical-engineer
+category: electrical
+greenhouse_job_ids:
+- 102
+description: Electrical Engineer. Develop board tests and diagnose signal integrity
+  problems.
+requirements:
+- FPGA
+- Verilog
+- SPI

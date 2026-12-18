@@ -1,0 +1,15 @@
+name: composite-weighted-mean
+type: aggregator
+deps:
+- screener-fit
+- screener-quality
+- advocate-work-history
+- advocate-education
+- advocate-projects
+aggregation: weighted_average
+weights:
+  screener-fit: 1
+  screener-quality: 1
+  advocate-work-history: 1
+  advocate-education: 1
+  advocate-projects: 1
